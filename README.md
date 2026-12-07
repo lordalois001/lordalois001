@@ -1,4 +1,4 @@
-# Hi, I'm Alois 👋
+# Hi, I'm Alois
 
 Just a guy obsessed with AI. I like building tools with it that actually run.
 
@@ -12,4 +12,4 @@ Python backtesting platform with 1-second replay and a parameter optimizer.\
 Watches a mailbox, reads invoice PDFs (even photographed ones) and files them by year and month.\
 `Python` `IMAP IDLE` `Tesseract OCR`
 
-A few others, but I signed an NDA
+A few others are under NDA.
