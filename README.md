@@ -14,4 +14,4 @@ Watches a mailbox, reads invoice PDFs (even photographed ones) and files them by
 
 ## How I work
 
-I build with Claude Code. My workflow is written down [here](https://github.com/lordalois001/tickforge/blob/main/docs/workflow.md).
+I build with Claude Code.
