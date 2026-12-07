@@ -12,5 +12,4 @@ Python backtesting platform with 1-second replay and a parameter optimizer.\
 Watches a mailbox, reads invoice PDFs (even photographed ones) and files them by year and month.\
 `Python` `IMAP IDLE` `Tesseract OCR`
 
-Some other, but I signed an NDA
-
+A few others, but I signed an NDA
