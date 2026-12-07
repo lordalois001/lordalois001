@@ -16,4 +16,4 @@ Watches a mailbox, reads invoice PDFs (even photographed ones) and files them by
 Demo support chatbot (German): answers from a knowledge base and hands over to a human when it should.\
 `Python` `BM25` `Claude CLI`
 
-A few others are under NDA.
+Most of my bigger work is under NDA, so what you see here is some small stuff I created outside of my work.
